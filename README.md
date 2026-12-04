@@ -1,2 +1,18 @@
-# carserv-auto-repair-web
-Automotive Repair &amp; Diagnostics web app with floating-to-sticky cobalt nav, staggered ice-blue cards &amp; 24/7 emergency split banner.
+# ST PAUL AUTO REPAIRS LTD — Auto body shop Website
+
+A modern, responsive, high-converting **Auto body shop** web application designed and engineered for **ST PAUL AUTO REPAIRS LTD** (Birmingham).
+
+### Live Website
+👉 **https://ebadali007.github.io/carserv-auto-repair-web/**
+
+### Highlights
+- **Industry-Tailored Design System:** Custom typography, responsive grid architecture, and smooth CSS micro-interactions.
+- **Interactive Booking & Lead Capture:** Built-in appointment/quote request modal and direct click-to-call integration.
+- **Custom Vector Branding:** Bespoke SVG brand emblem crafted specifically for ST PAUL AUTO REPAIRS LTD.
+- **Zero-Framework Bloat:** Lightning-fast load time with Tailwind CSS, semantic HTML5, and IntersectionObserver scroll reveals.
+
+### Tech Stack
+- HTML5 · Tailwind CSS · Modern CSS Animations (`@keyframes`, transitions, responsive grids) · Vanilla JavaScript
+
+---
+*Crafted by **Ebad Ali (Zai Ebad)** — Frontend & Full-Stack Web Developer*
